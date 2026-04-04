@@ -1,0 +1,17 @@
+{
+  "name": "@paulohgodinho/skills",
+  "version": "0.1.0",
+  "description": "Skills and agents for AI agent development",
+  "bin": {
+    "skills": "./bin/skills.js"
+  },
+  "files": [
+    "bin/",
+    "skills/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paulohgodinho/skills.git"
+  },
+  "license": "MIT"
+}
